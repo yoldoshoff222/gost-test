@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yakuniy GOST Imtihon</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>YAKUNIY DAVLAT ATTESTATSIYA TESTI</h2>
+
+    <p><strong>Fanlar:</strong> Matematika | Ona tili | Tabiatshunoslik | Texnologiya</p>
+
+    <div>
+        ⏳ Umumiy vaqt: <span id="timer">60:00</span>
+    </div>
+
+    <br>
+
+    <!-- START TUGMASI -->
+    <div id="menu">
+        <button onclick="startGostTest()">IMTIHONNI BOSHLASH</button>
+    </div>
+
+    <!-- SAVOLLAR CHIQADIGAN JOY -->
+    <div id="quiz" style="display:none;"></div>
+
+</div>
+
+<!-- FAN SAVOLLARI -->
+<script src="fan1.js"></script>
+<script src="fan2.js"></script>
+<script src="fan3.js"></script>
+<script src="fan4.js"></script>
+
+<!-- ASOSIY LOGIKA -->
+<script src="main.js"></script>
+
+</body>
+</html>

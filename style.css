@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    background: linear-gradient(135deg, #2b2f77, #c33764);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #ffffff;
+    width: 850px;
+    max-width: 95%;
+    padding: 50px;
+    border-radius: 22px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+/* Sarlavha */
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* Fan tugmalari */
+button {
+    background: #e5e5e5;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #d4d4d4;
+}
+
+/* Timer */
+.timer {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* SAVOL BLOKI */
+.question-box {
+    margin-top: 35px;
+    text-align: left;
+}
+
+/* Savol matni */
+.question-box h4 {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* Variantlar */
+button.option {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    margin: 12px 0;
+    font-size: 18px;
+    border-radius: 12px;
+    border: none;
+    background: #e5e5e5;
+    text-align: center;
+}
+
+/* Hover */
+button.option:hover {
+    background: #d4d4d4;
+}
+
+/* To‘g‘ri */
+.correct {
+    background: #4CAF50 !important;
+    color: white;
+}
+
+/* Noto‘g‘ri */
+.wrong {
+    background: #f44336 !important;
+    color: white;
+}
